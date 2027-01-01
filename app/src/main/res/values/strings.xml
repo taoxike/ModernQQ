@@ -208,6 +208,7 @@
     <string name="settings_flash_pic">闪照以普通图片查看</string>
     <string name="settings_flash_pic_summary">闪照按普通图片处理，可直接查看与保存</string>
     <string name="profile_qzone">QQ 空间</string>
+    <string name="contact_qzone_view">查看空间</string>
     <string name="profile_qzone_open_failed">无法打开 QQ 空间</string>
 
     <!-- ========== 关于页 ========== -->

@@ -460,6 +460,7 @@ private fun ContactDetailHeaderMaterial(
             isGroup = false,
             isOnline = contact.isOnline,
             onDismiss = { showAvatarPreview = false },
+            avatarUin = detail.timId,
         )
     }
     TonalCard(modifier = Modifier.fillMaxWidth()) {
